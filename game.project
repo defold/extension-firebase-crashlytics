@@ -34,7 +34,7 @@ bundle_identifier = com.defold.firebase
 
 [android]
 package = com.defold.firebase
-minimum_sdk_version = 23
+minimum_sdk_version = 24
 manifest = /assets/android/AndroidManifest.xml
 
 [osx]
