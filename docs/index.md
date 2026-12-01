@@ -38,14 +38,14 @@ end
 
 Wait for `firebase.MSG_INITIALIZED` before calling `firebase.crashlytics.initialize()`.
 
-Current Firebase Android SDKs require Android API level 23 or newer. Set this in `game.project`:
+Current Firebase Android SDKs require Android API level 24 or newer. Set this in `game.project`:
 
 ```ini
 [android]
-minimum_sdk_version = 23
+minimum_sdk_version = 24
 ```
 
-Firebase Apple SDK 12.x requires iOS 15.0 or newer. The macOS extension manifest targets macOS 11.0 or newer.
+Firebase Apple SDK 13.x requires iOS 15.0 or newer. The macOS extension manifest targets macOS 11.0 or newer.
 
 
 ## Usage
